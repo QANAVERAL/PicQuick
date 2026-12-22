@@ -20,8 +20,8 @@ The latest stable version is available in the [Releases](../../releases/latest) 
 |---|---|
 | Developer | **QANAVERAL** |
 | Package name | `qanaveral.picquick` |
-| Current version | `1.2.0` |
-| Version code | `484` |
+| Current version | `1.2.3` |
+| Version code | `555` |
 | Requires Android | Android 7.0 and above |
 | Operation mode | Local offline gallery |
 
