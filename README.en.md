@@ -27,9 +27,31 @@ The latest stable version is available in the [Releases](../../releases/latest) 
 
 ## Features
 
-PicQuick displays local photos and videos by folder, supports sorting, hidden albums, manual ordering, multi-select, renaming, file sharing, and deletion. The built-in player can resume playback from a saved position, supports subtitles and audio tracks. It has Russian and English interfaces.
+**Browsing and folders:**  
+• Photos, GIFs and videos.  
+• Sorting, including manual order.  
+• Pin and hide folders, plus a vault for hidden content (open it by tapping the app name on the home screen 5 times).  
+• Context menu on long press for files and folders.  
 
-The app contains no ads, cloud sync, analytics, or trackers.
+**Grid:**  
+• Adjustable number of columns.  
+• File names on thumbnails, which can also be enabled for videos only.  
+• Grid scroll position is remembered.  
+
+**File management:**  
+• Multi-select: one by one, drag your finger to select a range and adjust its boundaries, long press to select all files, quick clear.  
+• Rename, details, share, open in an external app, pick files for third-party apps.  
+• Delete with confirmation, bypassing the trash: the file is deleted immediately and permanently.  
+
+**Privacy:**  
+• Blur the thumbnail of individual photos and videos via the context menu. A blurred file is removed from the folder cover, if it was on it. This hides content from casual glances only: in full-screen view the file opens as usual.  
+
+**Video player:**  
+• Resume playback, speed 0.25-2.5x, double-tap to seek, gestures, zoom, audio tracks, subtitles, autoplay next.  
+• Software audio decoding for formats your phone can't play natively: AC-3, E-AC-3, DTS, DTS-HD, TrueHD, Opus, FLAC, AAC, Vorbis, ALAC and more.  
+
+**Appearance:**  
+• Light, dark and system themes, customizable accent color, Russian and English interface.
 
 ## Screenshots 📸
 
