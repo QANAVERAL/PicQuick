@@ -6,7 +6,7 @@
   <img src="Banner.png" width="800" alt="PicQuick">
 </p>
 
-**PicQuick** is a fast and lightweight offline gallery for Android in the spirit of classic QuickPic. The app is designed for local viewing of photos and videos without ads, cloud sync, or analytics.
+**PicQuick** is a fast and lightweight offline gallery for Android in the spirit of classic QuickPic. The app is designed for local viewing of photos, GIFs and videos. Without ads, cloud sync, or analytics.
 
 > This repository is the official public release page for PicQuick. The source code is not published here.
 
