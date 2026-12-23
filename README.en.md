@@ -12,8 +12,7 @@
 
 ## Official Download
 
-The latest stable version is available in the Releases section.  
-
+The latest stable version is available in the Releases section:  
 [Download latest...](../../releases/latest)
 
 ## App Details
