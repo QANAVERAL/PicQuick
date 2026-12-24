@@ -48,7 +48,7 @@ The latest stable version is available in the Releases section:
 • Blur the thumbnail of individual photos and videos via the context menu. A blurred file is removed from the folder cover, if it was on it. This hides content from casual glances only: in full-screen view the file opens as usual.  
 
 **Video player:**  
-• Resume playback, speed 0.25-2.5x, double-tap to seek, gestures, zoom, audio tracks, subtitles, autoplay next.  
+• Resume playback, speed 0.25-2.5x, double-tap to seek, zoom, audio tracks, subtitles, autoplay next.  
 • Software audio decoding for formats your phone can't play natively: AC-3, E-AC-3, DTS, DTS-HD, TrueHD, Opus, FLAC, AAC, Vorbis, ALAC and more.  
 
 **Appearance:**  
